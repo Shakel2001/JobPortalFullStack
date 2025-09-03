@@ -1,0 +1,14 @@
+# React frontend
+FE/node_modules
+FE/build
+
+# Spring Boot backend
+jobportal/build
+jobportal/.gradle
+jobportal/.idea
+jobportal/out
+*.iml
+
+# OS files
+.DS_Store
+
